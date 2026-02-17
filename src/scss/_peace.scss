@@ -1,0 +1,102 @@
+    .back-info{
+        background-color: black;
+        width: 100%;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+    }
+
+   
+
+   
+
+    .place {
+        position: absolute;
+        left: 50%;
+        translate: -50%;
+        color: #ffffff;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 25px;
+        font-weight: 400;
+        z-index: 10;
+
+    }
+
+    .trip{
+        position: absolute;
+        left: 50%;
+        top: 40px;
+        translate: -50%;
+        color: #b0b0b0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 22px;
+        font-weight: 400;
+        z-index: 10;
+
+    }
+    .destination {
+        position: absolute;
+        left: 50%;
+        top: 40px;
+        translate: -50%;
+        color: #b0b0b0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 22px;
+        font-weight: 400;
+        z-index: 10;
+        border: none;
+        background-color: transparent;
+        border-radius: 6px;
+        padding: 4px 12px;
+        border: 1px solid transparent;
+        text-decoration: none;
+        transition: all 0.2s ease;
+    }
+
+.destination:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.destination:active {
+    background-color: rgba(255, 255, 255, 0.12);
+    transform: scale(0.98);
+}
+
+
+.custom-scroll{
+    margin-top: 130px;
+    display: flex;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    width: 100%;
+    gap: 15px;
+    scrollbar-width: none;
+    overflow: hidden;
+}
+.custom-scroll { 
+    display: flex;
+    width: max-content; 
+    animation: scroll 120s linear infinite; 
+}
+
+
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+.scroll-img {
+    flex: 0 0 auto;
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-right: 20px;
+    cursor: pointer;
+}

@@ -1,0 +1,36 @@
+@use 'mixins' as *; 
+
+.nav-menu-dest {
+    display: flex;
+    height: 100px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px; 
+}
+
+.logo1{
+    display: flex;
+    width: 90px;
+    height: 90px  ;
+}
+
+.wtf{
+    @include cta-button;
+}
+.exitdes{
+    @include cta-button;
+}
+.seach{
+    display: flex;
+    border: none;
+    background-color: transparent;
+}
+.seach:hover {
+    cursor: pointer;
+    color: #d4093c;
+}  

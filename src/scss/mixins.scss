@@ -1,0 +1,84 @@
+@mixin navmenu(
+  $color: #b0b0b0, 
+  $bg: transparent, 
+  $h-color: #ffffff, 
+  $h-bg: rgba(255, 255, 255, 0.08),
+  $a-bg: rgba(255, 255, 255, 0.12)
+) {
+  display: flex;
+  align-items: center;
+  background-color: $bg;
+  color: $color;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  &:hover {
+    color: $h-color;
+    background-color: $h-bg;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  &:active {
+    background-color: $a-bg;
+    transform: scale(0.98);
+  }
+}
+
+@mixin cta-button(
+    $color: #d20f0f,
+    $color-underline: #000000,
+    $size-underline: 14px,
+    $size: 200px,
+    $color-hovunderline: #d4093c, // Ця змінна тепер працюватиме
+) {
+  color: $color;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: $size;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: 500;
+  display: flex;
+
+  .hover-underline-animation {
+    position: relative;
+    color: $color-underline;
+    padding-bottom: 4px; 
+    font-size: $size-underline;
+    display: inline-block;
+    transition: color 0.25s ease-out;
+
+    &:after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      transform: scaleX(0);
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: $color-underline; 
+      transform-origin: bottom right;
+      transition: transform 0.25s ease-out;
+    }
+  }
+
+  
+  &:hover {
+    .hover-underline-animation {
+      color: $color-hovunderline;
+
+      &:after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+        background-color: $color-hovunderline; 
+      }
+    }
+  }
+}

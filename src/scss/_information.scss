@@ -1,0 +1,79 @@
+    .back-inf{
+        background-color: black;
+        width: 100%;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+        
+    }
+    .info-text{
+        position: absolute;
+        color: white;
+        min-width: 600px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 30px;
+        font-weight: bolder;
+        white-space: nowrap;
+        margin-top: 60px;
+        margin-left: 120px;
+        z-index: 10 ;
+    }
+    .infound{
+        position: absolute;
+        color: #b0b0b0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        z-index: 10;
+        margin-top: 20px;
+
+    }
+
+.join{
+    z-index: 10;
+    border-radius: 10px;
+    padding: 4px 12px;
+    background-color: white;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 20px;
+    color: black;
+    font-weight: 400;
+    margin-top: 20px;
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.join:hover {
+    transform: scale(1.05);
+    
+
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+    .scene {
+        position: absolute;
+        width: 1040px;
+        height: 650px;
+        perspective: 1200px;
+        margin-top: 200px;
+        margin-left: 500px;
+        z-index: 1;
+
+    }
+
+    .photo-3d {
+        width: 100%;
+        height: 100%;
+        background-image: url("../images/hungary.jpg");
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+        transform: rotateX(20deg) rotateY(-10deg) rotateZ(5deg) scale(0.9);
+        box-shadow: 0 50px 100px rgba(0, 0, 0, 0.5);
+        transition: transform 0.5s ease;
+    }
+
+    .scene:hover .photo-3d {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+    }
